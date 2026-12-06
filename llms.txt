@@ -1,0 +1,14 @@
+# ap-kit
+
+> Accounts payable: supplier bills, input VAT recoverability, and the three-way split between payable, deductible tax and expense. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [ap-kit](https://docs.rs/ap-kit): v0.1.5, Accounts payable: supplier bills, input VAT recoverability, and the three-way split between payable, deductible tax and expense
+
+## Docs
+
+- [ap-kit site](https://ap-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/ap-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)

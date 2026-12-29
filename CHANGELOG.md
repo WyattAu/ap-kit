@@ -5,6 +5,14 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-27
+
+### Changed
+
+- double-entry dependency pinned to =0.1.2 (tracks the ledger crate's
+  current release; unblocks estate-integration's money-family pin train —
+  see WyattAu/estate-registries PR #6 chain).
+
 ## [0.1.5] - 2026-10-24
 
 ### Changed

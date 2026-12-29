@@ -4,7 +4,7 @@ version = 4
 
 [[package]]
 name = "ap-kit"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "double-entry",
  "vat-rules",
@@ -12,9 +12,9 @@ dependencies = [
 
 [[package]]
 name = "double-entry"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "56a8b69418f349404539d7ad2c577912a9d3ef713a5cf834e26fecfdfbcc9732"
+checksum = "65b571450c1cb5776daa3409ba3fa19fffaff11134da3c6116b637e0784d3573"
 
 [[package]]
 name = "vat-rules"
